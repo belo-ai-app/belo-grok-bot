@@ -1,0 +1,32 @@
+name: Validate Grok Bot Plugin
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Validate Cursor / Grok Bot manifest and MCP config
+        run: |
+          node -e '
+            const fs = require("fs");
+            const manifest = JSON.parse(fs.readFileSync(".cursor-plugin/plugin.json", "utf8"));
+            const mcp = JSON.parse(fs.readFileSync("mcp.json", "utf8"));
+            if (manifest.name !== "belo-ai") throw new Error("bad manifest name");
+            if (mcp.mcpServers?.belo?.url !== "https://belo.ai/mcp") throw new Error("bad mcp url");
+            if (!fs.existsSync("skills/belo-workspace/SKILL.md")) throw new Error("missing skill");
+            if (!fs.existsSync("assets/logo.png")) throw new Error("missing logo");
+            console.log("Grok Bot / Cursor plugin OK:", manifest.name, manifest.version);
+          '

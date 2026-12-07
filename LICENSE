@@ -1,0 +1,22 @@
+Belo AI Proprietary License
+
+Copyright (c) Belo AI. All rights reserved.
+
+This repository and all of its contents, including source code, documentation, and
+other materials (collectively, the "Software"), are the exclusive property of Belo AI.
+
+No permission is granted to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, or to permit persons to whom the Software is
+furnished to do so, except pursuant to an express written agreement with Belo AI.
+
+Unauthorized use, copying, modification, distribution, or disclosure of the Software
+is strictly prohibited.
+
+Third-party components
+----------------------
+The Software may include or depend on third-party software, data, and other materials
+that are subject to separate license terms and notices. Those third-party terms govern
+your use of the third-party components, and nothing in this license limits any rights
+granted by those third-party licenses.
+
+See `THIRD_PARTY_NOTICES.md` for additional information.

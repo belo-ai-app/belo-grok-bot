@@ -1,0 +1,20 @@
+{
+  "name": "belo-ai",
+  "version": "1.0.21",
+  "description": "Run reproducible analyses with SQL, R or Python on your files, connected databases and official statistics. Get charts and dashboards that show their data, code and methodology.",
+  "author": {
+    "name": "Belo AI"
+  },
+  "homepage": "https://belo.ai",
+  "license": "Proprietary",
+  "displayName": "Belo AI",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "belo",
+    "belo ai",
+    "belo lake"
+  ],
+  "category": "integrations",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
